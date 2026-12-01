@@ -886,5 +886,116 @@
     "mins": 78
    }
   ]
+ },
+ "12": {
+  "gw": 12,
+  "n": 200,
+  "bias": 0.15654500000000002,
+  "mae": 2.290205,
+  "pred_mean": 2.923455,
+  "act_mean": 3.08,
+  "by_pos": {
+   "GKP": {
+    "n": 19,
+    "pred": 3.2515263157894734,
+    "act": 2.9473684210526314
+   },
+   "DEF": {
+    "n": 76,
+    "pred": 2.8335,
+    "act": 2.5
+   },
+   "MID": {
+    "n": 86,
+    "pred": 2.8360697674418605,
+    "act": 3.2906976744186047
+   },
+   "FWD": {
+    "n": 19,
+    "pred": 3.3507368421052632,
+    "act": 4.578947368421052
+   }
+  },
+  "starters": 105,
+  "short": 11,
+  "blanked": 5,
+  "xi_pred": 46.531,
+  "xi_act": 64,
+  "worst": [
+   {
+    "id": 541,
+    "name": "Meunier",
+    "pos": "DEF",
+    "xp": 3.023,
+    "xmins": 59.7,
+    "pts": -3,
+    "mins": 11
+   },
+   {
+    "id": 504,
+    "name": "Vuskovic",
+    "pos": "DEF",
+    "xp": 5.424,
+    "xmins": 79.9,
+    "pts": 1,
+    "mins": 43
+   },
+   {
+    "id": 145,
+    "name": "Fofana",
+    "pos": "DEF",
+    "xp": 3.109,
+    "xmins": 54.4,
+    "pts": -1,
+    "mins": 55
+   },
+   {
+    "id": 542,
+    "name": "E.Le F\u00e9e",
+    "pos": "MID",
+    "xp": 5.049,
+    "xmins": 81.6,
+    "pts": 1,
+    "mins": 68
+   },
+   {
+    "id": 8,
+    "name": "Calafiori",
+    "pos": "DEF",
+    "xp": 4.037,
+    "xmins": 74.5,
+    "pts": 0,
+    "mins": 45
+   }
+  ],
+  "best": [
+   {
+    "id": 95,
+    "name": "O.Dango",
+    "pos": "MID",
+    "xp": 3.274,
+    "xmins": 62.9,
+    "pts": 14,
+    "mins": 86
+   },
+   {
+    "id": 290,
+    "name": "Slater",
+    "pos": "MID",
+    "xp": 2.469,
+    "xmins": 80.0,
+    "pts": 13,
+    "mins": 86
+   },
+   {
+    "id": 108,
+    "name": "Wilson",
+    "pos": "FWD",
+    "xp": 1.805,
+    "xmins": 46.0,
+    "pts": 12,
+    "mins": 52
+   }
+  ]
  }
 }

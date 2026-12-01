@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 30 Nov 2026_
+_Updated 01 Dec 2026_
 
 ## Summary
 
@@ -14,10 +14,11 @@ _Updated 30 Nov 2026_
 | 9 | 203 | 2.84 | 3.00 | +0.16 | 1.99 | 47.3 | 45 |
 | 10 | 200 | 2.91 | 3.19 | +0.29 | 2.17 | 45.6 | 43 |
 | 11 | 206 | 2.96 | 3.17 | +0.21 | 2.37 | 48.9 | 47 |
+| 12 | 200 | 2.92 | 3.08 | +0.16 | 2.29 | 46.5 | 64 |
 
 ## Calibration
 
-Mean bias across 8 gameweeks: **+0.24 points per player**.
+Mean bias across 9 gameweeks: **+0.23 points per player**.
 Within noise. No adjustment justified.
 
 ## Minutes
@@ -32,24 +33,25 @@ Within noise. No adjustment justified.
 | 9 | 112 | 7 | 2 |
 | 10 | 115 | 10 | 2 |
 | 11 | 113 | 18 | 7 |
+| 12 | 105 | 11 | 5 |
 
 Early substitutions are expensive: 1 appearance point instead of 2, no clean sheet, and usually no defensive contribution. If this column stays high the minutes model is the problem, not the attacking projections.
 
-## Biggest misses, GW11
+## Biggest misses, GW12
 
 | Player | Predicted | Actual | Error |
 |---|---|---|---|
-| Tarkowski | 3.08 | -4 | -7.08 |
-| Gabriel | 7.27 | 1 | -6.27 |
-| Konsa | 7.08 | 1 | -6.08 |
-| Vuskovic | 5.43 | 0 | -5.43 |
-| N.Jackson | 7.10 | 2 | -5.10 |
+| Meunier | 3.02 | -3 | -6.02 |
+| Vuskovic | 5.42 | 1 | -4.42 |
+| Fofana | 3.11 | -1 | -4.11 |
+| E.Le Fée | 5.05 | 1 | -4.05 |
+| Calafiori | 4.04 | 0 | -4.04 |
 
 **By position, latest gameweek**
 
 | Pos | n | Predicted avg | Actual avg |
 |---|---|---|---|
-| GKP | 20 | 3.42 | 3.75 |
-| DEF | 77 | 2.96 | 2.62 |
-| MID | 91 | 2.74 | 3.40 |
-| FWD | 18 | 3.53 | 3.72 |
+| GKP | 19 | 3.25 | 2.95 |
+| DEF | 76 | 2.83 | 2.50 |
+| MID | 86 | 2.84 | 3.29 |
+| FWD | 19 | 3.35 | 4.58 |

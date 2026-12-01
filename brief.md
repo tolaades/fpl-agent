@@ -1,37 +1,37 @@
-# Gameweek 13 brief
+# Gameweek 14 brief
 
-Deadline **Tue 01 Dec 13:30 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW13-17
+Deadline **Sat 05 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW14-18
 
-## Recommended XI (4-5-1) - 44.8 projected, 50.2 with captain
+## Recommended XI (4-5-1) - 29.1 projected, 33.2 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
-| GKP | Kinsky | TOT | FUL(H) | 1.38 | 0.64 | 4.37 |
-| DEF | Ajer | BRE | ARS(H) | 1.23 | 0.95 | 5.40 |
-| DEF | Virgil | LIV | SUN(H) | 2.14 | 0.48 | 4.65 |
-| DEF | Kayode | BRE | ARS(H) | 1.23 | 0.95 | 4.20 |
-| DEF | Calafiori | ARS | BRE(A) | 0.95 | 1.23 | 2.68 |
-| MID | Szoboszlai **(C)** | LIV | SUN(H) | 2.14 | 0.48 | 5.41 |
-| MID | Palmer | CHE | CRY(H) | 3.46 | 1.10 | 4.80 |
-| MID | Groß | BHA | BOU(A) | 1.46 | 1.19 | 4.00 |
-| MID | Schade | BRE | ARS(H) | 1.23 | 0.95 | 2.41 |
-| MID | Cherki | MCI | LEE(H) | 1.54 | 1.01 | 2.11 |
-| FWD | Haaland | MCI | LEE(H) | 1.54 | 1.01 | 4.74 |
+| GKP | Kinsky | TOT | ARS(H) | 0.77 | 1.06 | 2.74 |
+| DEF | Ajer | BRE | MCI(H) | 1.91 | 1.17 | 3.49 |
+| DEF | Kayode | BRE | MCI(H) | 1.91 | 1.17 | 2.94 |
+| DEF | Virgil | LIV | CHE(A) | 1.71 | 1.45 | 2.55 |
+| DEF | Calafiori | ARS | TOT(A) | 1.06 | 0.77 | 1.80 |
+| MID | Szoboszlai **(C)** | LIV | CHE(A) | 1.71 | 1.45 | 4.12 |
+| MID | Groß | BHA | NFO(A) | 1.76 | 0.73 | 3.14 |
+| MID | Schade | BRE | MCI(H) | 1.91 | 1.17 | 1.89 |
+| MID | Palmer | CHE | LIV(H) | 1.45 | 1.71 | 1.87 |
+| MID | Cherki | MCI | BRE(A) | 1.17 | 1.91 | 1.68 |
+| FWD | Haaland | MCI | BRE(A) | 1.17 | 1.91 | 2.87 |
 
-**Bench:** Wissa (1.4), Shaw (0.7), João Pedro (0.0), Lammens (2.2)
+**Bench:** Wissa (1.0), Shaw (0.8), João Pedro (0.0), Lammens (1.5)
 
 ## Transfers (0 free)
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
-| João Pedro | Evanilson | BOU | £6.7m | +21.76 |
-| João Pedro | N.Jackson | AVL | £7.3m | +18.53 |
-| João Pedro | Calvert-Lewin | LEE | £6.1m | +18.08 |
-| João Pedro | Havertz | ARS | £7.4m | +17.93 |
-| João Pedro | Barry | EVE | £5.7m | +17.58 |
-| Cherki | Tavernier | BOU | £6.8m | +15.34 |
-| João Pedro | McBurnie | HUL | £5.5m | +15.07 |
-| Cherki | Wirtz | LIV | £7.6m | +14.30 |
+| João Pedro | Evanilson | BOU | £6.7m | +13.84 |
+| João Pedro | Calvert-Lewin | LEE | £6.1m | +11.92 |
+| João Pedro | Barry | EVE | £5.7m | +11.88 |
+| João Pedro | Havertz | ARS | £7.4m | +11.70 |
+| João Pedro | N.Jackson | AVL | £7.3m | +10.72 |
+| João Pedro | McBurnie | HUL | £5.6m | +9.90 |
+| João Pedro | Strand Larsen | CRY | £5.9m | +9.19 |
+| João Pedro | Delap | NFO | £5.3m | +9.08 |
 
 ## Risk in your squad
 
