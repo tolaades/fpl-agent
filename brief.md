@@ -24,14 +24,14 @@ Deadline **Sat 05 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
-| João Pedro | Evanilson | BOU | £6.7m | +20.26 |
+| João Pedro | Evanilson | BOU | £6.8m | +20.26 |
 | João Pedro | Barry | EVE | £5.7m | +17.12 |
-| João Pedro | Calvert-Lewin | LEE | £6.1m | +16.68 |
+| João Pedro | Calvert-Lewin | LEE | £6.2m | +16.68 |
 | João Pedro | N.Jackson | AVL | £7.2m | +16.10 |
 | João Pedro | Emegha | CHE | £4.9m | +14.52 |
 | Calafiori | De Cuyper | BHA | £5.6m | +13.95 |
 | Cherki | Gomez | BHA | £5.1m | +13.02 |
-| Cherki | Barnes | NEW | £6.2m | +12.62 |
+| Cherki | Barnes | NEW | £6.3m | +12.62 |
 
 ## Risk in your squad
 

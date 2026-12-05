@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 04 Dec 2026_
+_Updated 05 Dec 2026_
 
 ## Summary
 
@@ -15,10 +15,11 @@ _Updated 04 Dec 2026_
 | 10 | 200 | 2.91 | 3.19 | +0.29 | 2.17 | 45.6 | 43 |
 | 11 | 206 | 2.96 | 3.17 | +0.21 | 2.37 | 48.9 | 47 |
 | 12 | 200 | 2.92 | 3.08 | +0.16 | 2.29 | 46.5 | 64 |
+| 13 | 205 | 2.89 | 3.06 | +0.17 | 2.05 | 50.2 | 28 |
 
 ## Calibration
 
-Mean bias across 9 gameweeks: **+0.23 points per player**.
+Mean bias across 10 gameweeks: **+0.22 points per player**.
 Within noise. No adjustment justified.
 
 ## Minutes
@@ -34,24 +35,25 @@ Within noise. No adjustment justified.
 | 10 | 115 | 10 | 2 |
 | 11 | 113 | 18 | 7 |
 | 12 | 105 | 11 | 5 |
+| 13 | 105 | 19 | 4 |
 
 Early substitutions are expensive: 1 appearance point instead of 2, no clean sheet, and usually no defensive contribution. If this column stays high the minutes model is the problem, not the attacking projections.
 
-## Biggest misses, GW12
+## Biggest misses, GW13
 
 | Player | Predicted | Actual | Error |
 |---|---|---|---|
-| Meunier | 3.02 | -3 | -6.02 |
-| Vuskovic | 5.42 | 1 | -4.42 |
-| Fofana | 3.11 | -1 | -4.11 |
-| E.Le Fée | 5.05 | 1 | -4.05 |
-| Calafiori | 4.04 | 0 | -4.04 |
+| Van Hecke | 6.20 | 0 | -6.20 |
+| Tavernier | 4.98 | 1 | -3.98 |
+| Konsa | 3.87 | 0 | -3.87 |
+| Justin | 3.85 | 0 | -3.85 |
+| Evanilson | 5.48 | 2 | -3.48 |
 
 **By position, latest gameweek**
 
 | Pos | n | Predicted avg | Actual avg |
 |---|---|---|---|
-| GKP | 19 | 3.25 | 2.95 |
-| DEF | 76 | 2.83 | 2.50 |
-| MID | 86 | 2.84 | 3.29 |
-| FWD | 19 | 3.35 | 4.58 |
+| GKP | 20 | 3.22 | 3.15 |
+| DEF | 78 | 2.71 | 3.13 |
+| MID | 86 | 2.89 | 3.01 |
+| FWD | 21 | 3.24 | 2.90 |
