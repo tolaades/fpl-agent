@@ -1,40 +1,41 @@
-# Gameweek 14 brief
+# Gameweek 15 brief
 
-Deadline **Sat 05 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW14-18
+Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW15-19
 
-## Recommended XI (5-4-1) - 39.7 projected, 45.0 with captain
+## Recommended XI (4-5-1) - 38.8 projected, 45.4 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
-| GKP | Kinsky | TOT | ARS(H) | 0.76 | 1.04 | 3.70 |
-| DEF | Ajer | BRE | MCI(H) | 1.74 | 1.17 | 4.56 |
-| DEF | Kayode | BRE | MCI(H) | 1.74 | 1.17 | 3.79 |
-| DEF | Virgil | LIV | CHE(A) | 1.68 | 1.46 | 3.63 |
-| DEF | Shaw | MUN | COV(H) | 1.76 | 1.25 | 1.85 |
-| DEF | Calafiori | ARS | TOT(A) | 1.04 | 0.76 | 1.81 |
-| MID | Szoboszlai **(C)** | LIV | CHE(A) | 1.68 | 1.46 | 5.26 |
-| MID | Groß | BHA | NFO(A) | 1.61 | 0.70 | 4.33 |
-| MID | Palmer | CHE | LIV(H) | 1.46 | 1.68 | 2.90 |
-| MID | Schade | BRE | MCI(H) | 1.74 | 1.17 | 2.89 |
-| FWD | Haaland | MCI | BRE(A) | 1.17 | 1.74 | 5.00 |
+| GKP | Kinsky | TOT | HUL(A) | 0.82 | 1.14 | 2.63 |
+| DEF | Ajer | BRE | FUL(A) | 1.45 | 0.83 | 4.49 |
+| DEF | Kayode | BRE | FUL(A) | 1.45 | 0.83 | 3.84 |
+| DEF | Virgil | LIV | LEE(H) | 1.28 | 0.85 | 3.77 |
+| DEF | Calafiori | ARS | BOU(H) | 1.60 | 0.71 | 1.41 |
+| MID | Szoboszlai | LIV | LEE(H) | 1.28 | 0.85 | 4.76 |
+| MID | Groß | BHA | EVE(H) | 1.98 | 0.50 | 4.40 |
+| MID | Palmer | CHE | MCI(A) | 1.23 | 2.58 | 2.94 |
+| MID | Schade | BRE | FUL(A) | 1.45 | 0.83 | 2.26 |
+| MID | Cherki | MCI | CHE(H) | 2.58 | 1.23 | 1.82 |
+| FWD | Haaland **(C)** | MCI | CHE(H) | 2.58 | 1.23 | 6.52 |
 
-**Bench:** Cherki (1.7), Wissa (1.2), João Pedro (0.0), Lammens (2.2)
+**Bench:** Wissa (0.9), Shaw (0.8), João Pedro (0.0), Lammens (2.3)
 
 ## Transfers (0 free)
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
-| João Pedro | Evanilson | BOU | £6.8m | +20.26 |
-| João Pedro | Barry | EVE | £5.7m | +17.12 |
-| João Pedro | Calvert-Lewin | LEE | £6.2m | +16.68 |
-| João Pedro | N.Jackson | AVL | £7.2m | +16.10 |
-| João Pedro | Emegha | CHE | £4.9m | +14.52 |
-| Calafiori | De Cuyper | BHA | £5.6m | +13.95 |
-| Cherki | Gomez | BHA | £5.1m | +13.02 |
-| Cherki | Barnes | NEW | £6.3m | +12.62 |
+| João Pedro | Evanilson | BOU | £6.8m | +20.27 |
+| Calafiori | De Cuyper | BHA | £5.7m | +18.27 |
+| João Pedro | Calvert-Lewin | LEE | £6.2m | +17.90 |
+| Shaw | Mendy | HUL | £4.1m | +14.51 |
+| Calafiori | Vuskovic | BHA | £5.4m | +14.51 |
+| João Pedro | Emegha | CHE | £4.9m | +14.33 |
+| Cherki | Gomez | BHA | £5.1m | +14.12 |
+| Shaw | F.Kadıoğlu | BHA | £4.3m | +13.96 |
 
 ## Risk in your squad
 
+- **Shaw** (Man Utd) - Unspecified injury - 50% chance of playing | 50% to play
 - **João Pedro** (Chelsea) - Thigh injury - Unknown return date | 0% to play
 
 ## Your plan
