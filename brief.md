@@ -2,19 +2,19 @@
 
 Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW15-19
 
-## Recommended XI (4-5-1) - 38.8 projected, 45.4 with captain
+## Recommended XI (4-5-1) - 40.6 projected, 47.1 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
-| GKP | Kinsky | TOT | HUL(A) | 0.82 | 1.14 | 2.63 |
-| DEF | Ajer | BRE | FUL(A) | 1.45 | 0.83 | 4.49 |
-| DEF | Kayode | BRE | FUL(A) | 1.45 | 0.83 | 3.84 |
+| GKP | Kinsky | TOT | HUL(A) | 0.81 | 1.14 | 3.52 |
+| DEF | Ajer | BRE | FUL(A) | 1.46 | 0.89 | 4.42 |
 | DEF | Virgil | LIV | LEE(H) | 1.28 | 0.85 | 3.77 |
-| DEF | Calafiori | ARS | BOU(H) | 1.60 | 0.71 | 1.41 |
+| DEF | Kayode | BRE | FUL(A) | 1.46 | 0.89 | 3.77 |
+| DEF | Calafiori | ARS | BOU(H) | 1.57 | 0.71 | 2.36 |
 | MID | Szoboszlai | LIV | LEE(H) | 1.28 | 0.85 | 4.76 |
-| MID | Groß | BHA | EVE(H) | 1.98 | 0.50 | 4.40 |
+| MID | Groß | BHA | EVE(H) | 2.06 | 0.52 | 4.44 |
 | MID | Palmer | CHE | MCI(A) | 1.23 | 2.58 | 2.94 |
-| MID | Schade | BRE | FUL(A) | 1.45 | 0.83 | 2.26 |
+| MID | Schade | BRE | FUL(A) | 1.46 | 0.89 | 2.26 |
 | MID | Cherki | MCI | CHE(H) | 2.58 | 1.23 | 1.82 |
 | FWD | Haaland **(C)** | MCI | CHE(H) | 2.58 | 1.23 | 6.52 |
 
@@ -25,13 +25,13 @@ Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
 | João Pedro | Evanilson | BOU | £6.8m | +20.27 |
-| Calafiori | De Cuyper | BHA | £5.7m | +18.27 |
-| João Pedro | Calvert-Lewin | LEE | £6.2m | +17.90 |
-| Shaw | Mendy | HUL | £4.1m | +14.51 |
-| Calafiori | Vuskovic | BHA | £5.4m | +14.51 |
-| João Pedro | Emegha | CHE | £4.9m | +14.33 |
-| Cherki | Gomez | BHA | £5.1m | +14.12 |
-| Shaw | F.Kadıoğlu | BHA | £4.3m | +13.96 |
+| João Pedro | Calvert-Lewin | LEE | £6.3m | +18.00 |
+| João Pedro | Barry | EVE | £5.7m | +16.02 |
+| Shaw | Mendy | HUL | £4.1m | +14.49 |
+| João Pedro | Emegha | CHE | £4.9m | +14.31 |
+| João Pedro | Havertz | ARS | £7.4m | +14.24 |
+| Cherki | Gomez | BHA | £5.1m | +14.13 |
+| Shaw | F.Kadıoğlu | BHA | £4.3m | +13.89 |
 
 ## Risk in your squad
 
