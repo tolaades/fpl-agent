@@ -1108,5 +1108,116 @@
     "mins": 81
    }
   ]
+ },
+ "14": {
+  "gw": 14,
+  "n": 203,
+  "bias": 0.18980788177339902,
+  "mae": 2.2451182266009853,
+  "pred_mean": 2.854527093596059,
+  "act_mean": 3.044334975369458,
+  "by_pos": {
+   "GKP": {
+    "n": 20,
+    "pred": 3.23265,
+    "act": 3.85
+   },
+   "DEF": {
+    "n": 76,
+    "pred": 2.6309605263157896,
+    "act": 3.013157894736842
+   },
+   "MID": {
+    "n": 87,
+    "pred": 2.885425287356322,
+    "act": 2.8735632183908044
+   },
+   "FWD": {
+    "n": 20,
+    "pred": 3.19155,
+    "act": 3.1
+   }
+  },
+  "starters": 99,
+  "short": 6,
+  "blanked": 0,
+  "xi_pred": 44.969,
+  "xi_act": 30,
+  "worst": [
+   {
+    "id": 627,
+    "name": "Barcola",
+    "pos": "MID",
+    "xp": 3.484,
+    "xmins": 54.8,
+    "pts": -2,
+    "mins": 59
+   },
+   {
+    "id": 366,
+    "name": "Wirtz",
+    "pos": "MID",
+    "xp": 7.376,
+    "xmins": 80.5,
+    "pts": 2,
+    "mins": 82
+   },
+   {
+    "id": 60,
+    "name": "Hill",
+    "pos": "DEF",
+    "xp": 5.95,
+    "xmins": 80.1,
+    "pts": 1,
+    "mins": 90
+   },
+   {
+    "id": 566,
+    "name": "Silva",
+    "pos": "DEF",
+    "xp": 5.221,
+    "xmins": 79.9,
+    "pts": 1,
+    "mins": 90
+   },
+   {
+    "id": 593,
+    "name": "Dedi\u0107",
+    "pos": "DEF",
+    "xp": 2.086,
+    "xmins": 58.8,
+    "pts": -2,
+    "mins": 29
+   }
+  ],
+  "best": [
+   {
+    "id": 159,
+    "name": "Caicedo",
+    "pos": "MID",
+    "xp": 2.118,
+    "xmins": 53.8,
+    "pts": 16,
+    "mins": 90
+   },
+   {
+    "id": 428,
+    "name": "Cunha",
+    "pos": "MID",
+    "xp": 2.409,
+    "xmins": 60.5,
+    "pts": 14,
+    "mins": 68
+   },
+   {
+    "id": 426,
+    "name": "B.Fernandes",
+    "pos": "MID",
+    "xp": 4.545,
+    "xmins": 81.0,
+    "pts": 16,
+    "mins": 90
+   }
+  ]
  }
 }

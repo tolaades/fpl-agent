@@ -2,40 +2,40 @@
 
 Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW15-19
 
-## Recommended XI (4-5-1) - 40.6 projected, 47.1 with captain
+## Recommended XI (5-4-1) - 40.0 projected, 46.9 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
-| GKP | Kinsky | TOT | HUL(A) | 0.81 | 1.14 | 3.52 |
+| GKP | Kinsky | TOT | HUL(A) | 0.81 | 1.14 | 3.79 |
 | DEF | Ajer | BRE | FUL(A) | 1.46 | 0.89 | 4.42 |
 | DEF | Virgil | LIV | LEE(H) | 1.28 | 0.85 | 3.77 |
 | DEF | Kayode | BRE | FUL(A) | 1.46 | 0.89 | 3.77 |
-| DEF | Calafiori | ARS | BOU(H) | 1.57 | 0.71 | 2.36 |
+| DEF | Calafiori | ARS | BOU(H) | 1.57 | 0.71 | 1.91 |
+| DEF | Shaw | MUN | CRY(A) | 1.71 | 2.03 | 1.11 |
 | MID | Szoboszlai | LIV | LEE(H) | 1.28 | 0.85 | 4.76 |
 | MID | Groß | BHA | EVE(H) | 2.06 | 0.52 | 4.44 |
 | MID | Palmer | CHE | MCI(A) | 1.23 | 2.58 | 2.94 |
 | MID | Schade | BRE | FUL(A) | 1.46 | 0.89 | 2.26 |
-| MID | Cherki | MCI | CHE(H) | 2.58 | 1.23 | 1.82 |
-| FWD | Haaland **(C)** | MCI | CHE(H) | 2.58 | 1.23 | 6.52 |
+| FWD | Haaland **(C)** | MCI | CHE(H) | 2.58 | 1.23 | 6.88 |
 
-**Bench:** Wissa (0.9), Shaw (0.8), João Pedro (0.0), Lammens (2.3)
+**Bench:** Cherki (1.1), Wissa (0.7), João Pedro (0.0), Lammens (2.3)
 
 ## Transfers (0 free)
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
 | João Pedro | Evanilson | BOU | £6.8m | +20.27 |
-| João Pedro | Calvert-Lewin | LEE | £6.3m | +18.00 |
+| João Pedro | Calvert-Lewin | LEE | £6.3m | +18.54 |
 | João Pedro | Barry | EVE | £5.7m | +16.02 |
-| Shaw | Mendy | HUL | £4.1m | +14.49 |
+| Cherki | Gomez | BHA | £5.1m | +14.90 |
+| João Pedro | Havertz | ARS | £7.4m | +14.42 |
 | João Pedro | Emegha | CHE | £4.9m | +14.31 |
-| João Pedro | Havertz | ARS | £7.4m | +14.24 |
-| Cherki | Gomez | BHA | £5.1m | +14.13 |
-| Shaw | F.Kadıoğlu | BHA | £4.3m | +13.89 |
+| João Pedro | Mateta | CRY | £6.3m | +13.54 |
+| Cherki | Enzo | MCI | £6.8m | +13.53 |
 
 ## Risk in your squad
 
-- **Shaw** (Man Utd) - Unspecified injury - 50% chance of playing | 50% to play
+- **Shaw** (Man Utd) - Unspecified injury - 75% chance of playing | 75% to play
 - **João Pedro** (Chelsea) - Thigh injury - Unknown return date | 0% to play
 
 ## Your plan

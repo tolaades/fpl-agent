@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 07 Dec 2026_
+_Updated 08 Dec 2026_
 
 ## Summary
 
@@ -16,10 +16,11 @@ _Updated 07 Dec 2026_
 | 11 | 206 | 2.96 | 3.17 | +0.21 | 2.37 | 48.9 | 47 |
 | 12 | 200 | 2.92 | 3.08 | +0.16 | 2.29 | 46.5 | 64 |
 | 13 | 205 | 2.89 | 3.06 | +0.17 | 2.05 | 50.2 | 28 |
+| 14 | 203 | 2.85 | 3.04 | +0.19 | 2.25 | 45.0 | 30 |
 
 ## Calibration
 
-Mean bias across 10 gameweeks: **+0.22 points per player**.
+Mean bias across 11 gameweeks: **+0.22 points per player**.
 Within noise. No adjustment justified.
 
 ## Minutes
@@ -36,24 +37,25 @@ Within noise. No adjustment justified.
 | 11 | 113 | 18 | 7 |
 | 12 | 105 | 11 | 5 |
 | 13 | 105 | 19 | 4 |
+| 14 | 99 | 6 | 0 |
 
 Early substitutions are expensive: 1 appearance point instead of 2, no clean sheet, and usually no defensive contribution. If this column stays high the minutes model is the problem, not the attacking projections.
 
-## Biggest misses, GW13
+## Biggest misses, GW14
 
 | Player | Predicted | Actual | Error |
 |---|---|---|---|
-| Van Hecke | 6.20 | 0 | -6.20 |
-| Tavernier | 4.98 | 1 | -3.98 |
-| Konsa | 3.87 | 0 | -3.87 |
-| Justin | 3.85 | 0 | -3.85 |
-| Evanilson | 5.48 | 2 | -3.48 |
+| Barcola | 3.48 | -2 | -5.48 |
+| Wirtz | 7.38 | 2 | -5.38 |
+| Hill | 5.95 | 1 | -4.95 |
+| Silva | 5.22 | 1 | -4.22 |
+| Dedić | 2.09 | -2 | -4.09 |
 
 **By position, latest gameweek**
 
 | Pos | n | Predicted avg | Actual avg |
 |---|---|---|---|
-| GKP | 20 | 3.22 | 3.15 |
-| DEF | 78 | 2.71 | 3.13 |
-| MID | 86 | 2.89 | 3.01 |
-| FWD | 21 | 3.24 | 2.90 |
+| GKP | 20 | 3.23 | 3.85 |
+| DEF | 76 | 2.63 | 3.01 |
+| MID | 87 | 2.89 | 2.87 |
+| FWD | 20 | 3.19 | 3.10 |
