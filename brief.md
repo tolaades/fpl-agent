@@ -2,14 +2,14 @@
 
 Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW15-19
 
-## Recommended XI (5-4-1) - 40.7 projected, 47.6 with captain
+## Recommended XI (5-4-1) - 39.7 projected, 46.5 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
 | GKP | Kinsky | TOT | HUL(A) | 0.81 | 1.14 | 3.79 |
 | DEF | Ajer | BRE | FUL(A) | 1.46 | 0.89 | 4.78 |
 | DEF | Kayode | BRE | FUL(A) | 1.46 | 0.89 | 4.13 |
-| DEF | Virgil | LIV | LEE(H) | 1.28 | 0.85 | 3.68 |
+| DEF | Virgil | LIV | LEE(H) | 1.28 | 0.85 | 2.62 |
 | DEF | Calafiori | ARS | BOU(H) | 1.57 | 0.71 | 1.91 |
 | DEF | Shaw | MUN | CRY(A) | 1.71 | 2.03 | 1.64 |
 | MID | Szoboszlai | LIV | LEE(H) | 1.28 | 0.85 | 4.67 |
@@ -35,6 +35,7 @@ Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s
 
 ## Risk in your squad
 
+- **Virgil** (Liverpool) - Knee injury - 75% chance of playing | 75% to play
 - **João Pedro** (Chelsea) - Thigh injury - Unknown return date | 0% to play
 
 ## Your plan
