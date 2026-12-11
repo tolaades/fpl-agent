@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 10 Dec 2026_
+_Updated 11 Dec 2026_
 
 ## Summary
 

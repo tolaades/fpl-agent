@@ -2,15 +2,15 @@
 
 Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW15-19
 
-## Recommended XI (5-4-1) - 39.7 projected, 46.5 with captain
+## Recommended XI (5-4-1) - 38.7 projected, 45.6 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
 | GKP | Kinsky | TOT | HUL(A) | 0.81 | 1.14 | 3.79 |
 | DEF | Ajer | BRE | FUL(A) | 1.46 | 0.89 | 4.78 |
 | DEF | Kayode | BRE | FUL(A) | 1.46 | 0.89 | 4.13 |
-| DEF | Virgil | LIV | LEE(H) | 1.28 | 0.85 | 2.62 |
 | DEF | Calafiori | ARS | BOU(H) | 1.57 | 0.71 | 1.91 |
+| DEF | Virgil | LIV | LEE(H) | 1.28 | 0.85 | 1.71 |
 | DEF | Shaw | MUN | CRY(A) | 1.71 | 2.03 | 1.64 |
 | MID | Szoboszlai | LIV | LEE(H) | 1.28 | 0.85 | 4.67 |
 | MID | Groß | BHA | EVE(H) | 2.06 | 0.52 | 3.81 |
@@ -26,16 +26,16 @@ Deadline **Sat 12 Dec 08:30 America/New_York** | bank £0.1m | 0 free transfer(s
 |---|---|---|---|---|
 | João Pedro | Evanilson | BOU | £6.8m | +19.82 |
 | João Pedro | Calvert-Lewin | LEE | £6.3m | +18.54 |
+| Virgil | De Cuyper | BHA | £5.7m | +16.93 |
 | João Pedro | Barry | EVE | £5.7m | +16.02 |
 | João Pedro | Emegha | CHE | £4.9m | +14.81 |
 | João Pedro | Havertz | ARS | £7.4m | +14.42 |
 | Cherki | Gomez | BHA | £5.1m | +14.36 |
 | João Pedro | Mateta | CRY | £6.3m | +13.99 |
-| Cherki | Enzo | MCI | £6.8m | +13.53 |
 
 ## Risk in your squad
 
-- **Virgil** (Liverpool) - Knee injury - 75% chance of playing | 75% to play
+- **Virgil** (Liverpool) - Knee injury - 50% chance of playing | 50% to play
 - **João Pedro** (Chelsea) - Thigh injury - Unknown return date | 0% to play
 
 ## Your plan
