@@ -2,21 +2,21 @@
 
 Deadline **Sat 19 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW16-20
 
-## Recommended XI (5-4-1) - 37.6 projected, 43.8 with captain
+## Recommended XI (5-4-1) - 38.1 projected, 44.2 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
-| GKP | Kinsky | TOT | LIV(A) | 0.69 | 1.36 | 2.69 |
+| GKP | Kinsky | TOT | LIV(A) | 0.66 | 1.39 | 3.28 |
 | DEF | Kayode | BRE | NEW(H) | 2.06 | 0.79 | 4.47 |
 | DEF | Calafiori | ARS | MUN(H) | 2.84 | 0.58 | 2.98 |
 | DEF | Ajer | BRE | NEW(H) | 2.06 | 0.79 | 2.58 |
 | DEF | Shaw | MUN | ARS(A) | 0.58 | 2.84 | 1.46 |
-| DEF | Virgil | LIV | TOT(H) | 1.36 | 0.69 | 1.27 |
+| DEF | Virgil | LIV | TOT(H) | 1.39 | 0.66 | 1.29 |
 | MID | Groß | BHA | IPS(H) | 2.95 | 0.54 | 5.10 |
-| MID | Szoboszlai | LIV | TOT(H) | 1.36 | 0.69 | 4.53 |
+| MID | Szoboszlai | LIV | TOT(H) | 1.39 | 0.66 | 4.56 |
 | MID | Palmer | CHE | AVL(H) | 2.34 | 1.77 | 4.13 |
 | MID | Schade | BRE | NEW(H) | 2.06 | 0.79 | 2.20 |
-| FWD | Haaland **(C)** | MCI | HUL(H) | 1.81 | 1.02 | 6.19 |
+| FWD | Haaland **(C)** | MCI | HUL(H) | 1.72 | 1.03 | 6.08 |
 
 **Bench:** Cherki (0.9), Wissa (0.6), João Pedro (0.0), Lammens (2.4)
 
@@ -24,12 +24,12 @@ Deadline **Sat 19 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
-| Virgil | De Cuyper | BHA | £5.7m | +20.11 |
-| João Pedro | Calvert-Lewin | LEE | £6.4m | +18.14 |
+| Virgil | De Cuyper | BHA | £5.7m | +20.22 |
+| João Pedro | Calvert-Lewin | LEE | £6.4m | +18.08 |
 | João Pedro | Mateta | CRY | £6.4m | +18.08 |
 | João Pedro | N.Jackson | AVL | £7.1m | +17.61 |
-| João Pedro | Evanilson | BOU | £6.7m | +17.55 |
-| Virgil | Vuskovic | BHA | £5.5m | +16.75 |
+| João Pedro | Evanilson | BOU | £6.7m | +17.58 |
+| Virgil | Vuskovic | BHA | £5.5m | +16.84 |
 | Cherki | Ødegaard | ARS | £6.6m | +16.69 |
 | João Pedro | Havertz | ARS | £7.4m | +16.68 |
 

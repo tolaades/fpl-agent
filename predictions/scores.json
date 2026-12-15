@@ -1219,5 +1219,116 @@
     "mins": 90
    }
   ]
+ },
+ "15": {
+  "gw": 15,
+  "n": 203,
+  "bias": 0.5240492610837438,
+  "mae": 2.5555566502463054,
+  "pred_mean": 2.8798916256157634,
+  "act_mean": 3.4039408866995076,
+  "by_pos": {
+   "GKP": {
+    "n": 20,
+    "pred": 3.3011,
+    "act": 3.35
+   },
+   "DEF": {
+    "n": 81,
+    "pred": 2.6870123456790123,
+    "act": 2.8395061728395063
+   },
+   "MID": {
+    "n": 83,
+    "pred": 2.8526144578313253,
+    "act": 3.8313253012048194
+   },
+   "FWD": {
+    "n": 19,
+    "pred": 3.3779473684210526,
+    "act": 4
+   }
+  },
+  "starters": 102,
+  "short": 7,
+  "blanked": 3,
+  "xi_pred": 45.624,
+  "xi_act": 44,
+  "worst": [
+   {
+    "id": 87,
+    "name": "Ajer",
+    "pos": "DEF",
+    "xp": 4.781,
+    "xmins": 79.7,
+    "pts": 0,
+    "mins": 0
+   },
+   {
+    "id": 175,
+    "name": "van Ewijk",
+    "pos": "DEF",
+    "xp": 2.4,
+    "xmins": 76.1,
+    "pts": -2,
+    "mins": 90
+   },
+   {
+    "id": 472,
+    "name": "Murillo",
+    "pos": "DEF",
+    "xp": 4.089,
+    "xmins": 80.6,
+    "pts": 0,
+    "mins": 90
+   },
+   {
+    "id": 304,
+    "name": "O'Shea",
+    "pos": "DEF",
+    "xp": 2.997,
+    "xmins": 79.9,
+    "pts": -1,
+    "mins": 90
+   },
+   {
+    "id": 110,
+    "name": "Rushworth",
+    "pos": "GKP",
+    "xp": 2.928,
+    "xmins": 79.9,
+    "pts": -1,
+    "mins": 90
+   }
+  ],
+  "best": [
+   {
+    "id": 166,
+    "name": "N.Jackson",
+    "pos": "FWD",
+    "xp": 2.285,
+    "xmins": 64.4,
+    "pts": 20,
+    "mins": 90
+   },
+   {
+    "id": 15,
+    "name": "\u00d8degaard",
+    "pos": "MID",
+    "xp": 2.943,
+    "xmins": 71.4,
+    "pts": 15,
+    "mins": 90
+   },
+   {
+    "id": 483,
+    "name": "Ndoye",
+    "pos": "MID",
+    "xp": 1.546,
+    "xmins": 60.9,
+    "pts": 13,
+    "mins": 69
+   }
+  ]
  }
 }
