@@ -30,7 +30,7 @@ Deadline **Sat 19 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s
 | João Pedro | N.Jackson | AVL | £7.1m | +17.61 |
 | João Pedro | Evanilson | BOU | £6.7m | +17.58 |
 | Virgil | Vuskovic | BHA | £5.5m | +16.84 |
-| Cherki | Ødegaard | ARS | £6.6m | +16.69 |
+| Cherki | Ødegaard | ARS | £6.7m | +16.69 |
 | João Pedro | Havertz | ARS | £7.4m | +16.68 |
 
 ## Risk in your squad
