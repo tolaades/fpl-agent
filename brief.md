@@ -18,26 +18,26 @@ Deadline **Sat 19 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s
 | MID | Schade | BRE | NEW(H) | 2.06 | 0.79 | 2.20 |
 | FWD | Haaland **(C)** | MCI | HUL(H) | 1.72 | 1.03 | 6.08 |
 
-**Bench:** Cherki (0.9), Wissa (0.6), João Pedro (0.0), Lammens (2.4)
+**Bench:** Cherki (0.9), João Pedro (0.8), Wissa (0.6), Lammens (2.4)
 
 ## Transfers (0 free)
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
 | Virgil | De Cuyper | BHA | £5.7m | +20.22 |
-| João Pedro | Calvert-Lewin | LEE | £6.4m | +18.08 |
-| João Pedro | Mateta | CRY | £6.4m | +18.08 |
-| João Pedro | N.Jackson | AVL | £7.1m | +17.61 |
-| João Pedro | Evanilson | BOU | £6.7m | +17.58 |
 | Virgil | Vuskovic | BHA | £5.5m | +16.84 |
 | Cherki | Ødegaard | ARS | £6.7m | +16.69 |
-| João Pedro | Havertz | ARS | £7.4m | +16.68 |
+| Cherki | Gomez | BHA | £5.0m | +16.59 |
+| Cherki | Neto | CHE | £6.5m | +15.50 |
+| Virgil | Muharemović | LEE | £5.4m | +15.21 |
+| Virgil | Mendy | HUL | £4.1m | +14.85 |
+| Virgil | Hill | BOU | £5.9m | +14.76 |
 
 ## Risk in your squad
 
 - **Virgil** (Liverpool) - Knee injury - 50% chance of playing | 50% to play
 - **Ajer** (Brentford) - Illness - 75% chance of playing | 75% to play
-- **João Pedro** (Chelsea) - Thigh injury - Unknown return date | 0% to play
+- **João Pedro** (Chelsea) - Thigh injury - 75% chance of playing | 75% to play
 
 ## Your plan
 
