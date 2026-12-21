@@ -2,36 +2,36 @@
 
 Deadline **Sat 26 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW17-21
 
-## Recommended XI (4-5-1) - 33.8 projected, 40.4 with captain
+## Recommended XI (4-5-1) - 36.1 projected, 42.7 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
 | GKP | Kinsky | TOT | BOU(H) | 1.20 | 0.96 | 3.35 |
-| DEF | Kayode | BRE | IPS(A) | 2.03 | 1.09 | 3.77 |
-| DEF | Ajer | BRE | IPS(A) | 2.03 | 1.09 | 3.39 |
-| DEF | Calafiori | ARS | CRY(A) | 2.27 | 0.84 | 1.78 |
-| DEF | Shaw | MUN | NFO(H) | 1.32 | 1.28 | 1.44 |
+| DEF | Kayode | BRE | IPS(A) | 2.10 | 1.04 | 3.84 |
+| DEF | Ajer | BRE | IPS(A) | 2.10 | 1.04 | 3.45 |
+| DEF | Shaw | MUN | NFO(H) | 1.38 | 1.34 | 2.05 |
+| DEF | Calafiori | ARS | CRY(A) | 2.30 | 0.96 | 1.73 |
+| MID | Groß | BHA | FUL(A) | 1.73 | 0.57 | 4.66 |
 | MID | Szoboszlai | LIV | HUL(A) | 0.96 | 1.16 | 3.90 |
-| MID | Groß | BHA | FUL(A) | 1.66 | 0.60 | 3.04 |
 | MID | Palmer | CHE | COV(A) | 2.29 | 1.37 | 2.89 |
-| MID | Schade | BRE | IPS(A) | 2.03 | 1.09 | 1.94 |
+| MID | Schade | BRE | IPS(A) | 2.10 | 1.04 | 1.97 |
 | MID | Cherki | MCI | NEW(A) | 1.59 | 1.65 | 1.70 |
 | FWD | Haaland **(C)** | MCI | NEW(A) | 1.59 | 1.65 | 6.57 |
 
-**Bench:** João Pedro (0.8), Virgil (0.4), Wissa (0.0), Lammens (1.7)
+**Bench:** João Pedro (0.8), Virgil (0.4), Wissa (0.0), Lammens (2.5)
 
 ## Transfers (0 free)
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
-| Virgil | Muharemović | LEE | £5.4m | +18.93 |
-| Virgil | Mendy | HUL | £4.1m | +18.23 |
-| Virgil | Hill | BOU | £5.9m | +18.07 |
-| Virgil | Jacquet | LIV | £5.3m | +17.78 |
-| Virgil | Silva | BOU | £5.3m | +17.73 |
-| Virgil | Elvedi | LEE | £4.5m | +17.37 |
-| Virgil | Thiaw | NEW | £4.9m | +16.61 |
-| Virgil | Ajayi | HUL | £4.2m | +15.88 |
+| Virgil | De Cuyper | BHA | £5.8m | +24.69 |
+| Virgil | Vuskovic | BHA | £5.6m | +19.85 |
+| Virgil | Muharemović | LEE | £5.4m | +18.94 |
+| Virgil | Mendy | HUL | £4.1m | +18.09 |
+| Virgil | Hill | BOU | £5.9m | +18.08 |
+| Virgil | Silva | BOU | £5.3m | +17.75 |
+| Virgil | Jacquet | LIV | £5.3m | +17.64 |
+| Virgil | Elvedi | LEE | £4.5m | +17.38 |
 
 ## Risk in your squad
 
