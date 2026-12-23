@@ -1330,5 +1330,116 @@
     "mins": 69
    }
   ]
+ },
+ "16": {
+  "gw": 16,
+  "n": 197,
+  "bias": 0.35543654822335025,
+  "mae": 2.2405634517766497,
+  "pred_mean": 2.9491319796954314,
+  "act_mean": 3.3045685279187818,
+  "by_pos": {
+   "GKP": {
+    "n": 20,
+    "pred": 3.3528000000000002,
+    "act": 2.55
+   },
+   "DEF": {
+    "n": 80,
+    "pred": 2.714,
+    "act": 3.1875
+   },
+   "MID": {
+    "n": 81,
+    "pred": 2.9864691358024693,
+    "act": 3.4691358024691357
+   },
+   "FWD": {
+    "n": 16,
+    "pred": 3.4311875,
+    "act": 4
+   }
+  },
+  "starters": 107,
+  "short": 6,
+  "blanked": 0,
+  "xi_pred": 44.662,
+  "xi_act": 46,
+  "worst": [
+   {
+    "id": 82,
+    "name": "Kelleher",
+    "pos": "GKP",
+    "xp": 4.99,
+    "xmins": 82.7,
+    "pts": -4,
+    "mins": 30
+   },
+   {
+    "id": 54,
+    "name": "Gomes",
+    "pos": "MID",
+    "xp": 3.25,
+    "xmins": 49.0,
+    "pts": -2,
+    "mins": 54
+   },
+   {
+    "id": 572,
+    "name": "Tzolakis",
+    "pos": "GKP",
+    "xp": 5.009,
+    "xmins": 79.9,
+    "pts": 0,
+    "mins": 90
+   },
+   {
+    "id": 254,
+    "name": "Robinson",
+    "pos": "DEF",
+    "xp": 1.981,
+    "xmins": 67.8,
+    "pts": -3,
+    "mins": 48
+   },
+   {
+    "id": 85,
+    "name": "Van den Berg",
+    "pos": "DEF",
+    "xp": 4.555,
+    "xmins": 81.1,
+    "pts": 0,
+    "mins": 90
+   }
+  ],
+  "best": [
+   {
+    "id": 367,
+    "name": "Gakpo",
+    "pos": "MID",
+    "xp": 1.538,
+    "xmins": 49.0,
+    "pts": 15,
+    "mins": 87
+   },
+   {
+    "id": 453,
+    "name": "Barnes",
+    "pos": "MID",
+    "xp": 4.708,
+    "xmins": 77.8,
+    "pts": 18,
+    "mins": 90
+   },
+   {
+    "id": 127,
+    "name": "Gomez",
+    "pos": "MID",
+    "xp": 4.809,
+    "xmins": 79.0,
+    "pts": 16,
+    "mins": 79
+   }
+  ]
  }
 }

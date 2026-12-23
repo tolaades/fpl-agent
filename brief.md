@@ -2,36 +2,36 @@
 
 Deadline **Sat 26 Dec 06:00 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW17-21
 
-## Recommended XI (4-5-1) - 36.7 projected, 43.8 with captain
+## Recommended XI (4-5-1) - 36.5 projected, 43.6 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
 | GKP | Kinsky | TOT | BOU(H) | 1.20 | 0.96 | 3.04 |
 | DEF | Kayode | BRE | IPS(A) | 2.10 | 1.04 | 3.84 |
 | DEF | Ajer | BRE | IPS(A) | 2.10 | 1.04 | 3.45 |
-| DEF | Shaw | MUN | NFO(H) | 1.38 | 1.34 | 2.05 |
+| DEF | Shaw | MUN | NFO(H) | 1.38 | 1.34 | 2.18 |
 | DEF | Calafiori | ARS | CRY(A) | 2.30 | 0.96 | 1.77 |
-| MID | Groß | BHA | FUL(A) | 1.73 | 0.57 | 4.66 |
-| MID | Szoboszlai | LIV | HUL(A) | 0.96 | 1.16 | 3.90 |
+| MID | Groß | BHA | FUL(A) | 1.73 | 0.57 | 4.75 |
+| MID | Szoboszlai | LIV | HUL(A) | 0.96 | 1.16 | 3.50 |
 | MID | Palmer | CHE | COV(A) | 2.18 | 1.40 | 3.26 |
 | MID | Schade | BRE | IPS(A) | 2.10 | 1.04 | 1.97 |
 | MID | Cherki | MCI | NEW(A) | 1.59 | 1.65 | 1.70 |
 | FWD | Haaland **(C)** | MCI | NEW(A) | 1.59 | 1.65 | 7.07 |
 
-**Bench:** João Pedro (0.9), Virgil (0.4), Wissa (0.0), Lammens (2.5)
+**Bench:** João Pedro (0.9), Virgil (0.3), Wissa (0.0), Lammens (2.4)
 
 ## Transfers (0 free)
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
-| Virgil | De Cuyper | BHA | £5.8m | +24.69 |
-| Virgil | Vuskovic | BHA | £5.6m | +19.86 |
-| Virgil | Muharemović | LEE | £5.4m | +19.20 |
-| Virgil | Mendy | HUL | £4.1m | +18.10 |
+| Virgil | De Cuyper | BHA | £5.8m | +25.19 |
+| Virgil | Vuskovic | BHA | £5.6m | +20.35 |
+| Virgil | Muharemović | LEE | £5.5m | +19.33 |
+| Virgil | Mendy | HUL | £4.1m | +18.23 |
+| Virgil | Elvedi | LEE | £4.5m | +17.63 |
 | Virgil | Jacquet | LIV | £5.3m | +17.61 |
-| Virgil | Elvedi | LEE | £4.5m | +17.50 |
-| Virgil | Silva | BOU | £5.3m | +17.46 |
-| Virgil | Hill | BOU | £5.9m | +17.36 |
+| Virgil | Silva | BOU | £5.3m | +17.59 |
+| Virgil | Hill | BOU | £6.0m | +17.49 |
 
 ## Risk in your squad
 

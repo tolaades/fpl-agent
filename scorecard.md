@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 22 Dec 2026_
+_Updated 23 Dec 2026_
 
 ## Summary
 
@@ -18,10 +18,11 @@ _Updated 22 Dec 2026_
 | 13 | 205 | 2.89 | 3.06 | +0.17 | 2.05 | 50.2 | 28 |
 | 14 | 203 | 2.85 | 3.04 | +0.19 | 2.25 | 45.0 | 30 |
 | 15 | 203 | 2.88 | 3.40 | +0.52 | 2.56 | 45.6 | 44 |
+| 16 | 197 | 2.95 | 3.30 | +0.36 | 2.24 | 44.7 | 46 |
 
 ## Calibration
 
-Mean bias across 12 gameweeks: **+0.24 points per player**.
+Mean bias across 13 gameweeks: **+0.25 points per player**.
 Within noise. No adjustment justified.
 
 ## Minutes
@@ -40,24 +41,25 @@ Within noise. No adjustment justified.
 | 13 | 105 | 19 | 4 |
 | 14 | 99 | 6 | 0 |
 | 15 | 102 | 7 | 3 |
+| 16 | 107 | 6 | 0 |
 
 Early substitutions are expensive: 1 appearance point instead of 2, no clean sheet, and usually no defensive contribution. If this column stays high the minutes model is the problem, not the attacking projections.
 
-## Biggest misses, GW15
+## Biggest misses, GW16
 
 | Player | Predicted | Actual | Error |
 |---|---|---|---|
-| Ajer | 4.78 | 0 | -4.78 |
-| van Ewijk | 2.40 | -2 | -4.40 |
-| Murillo | 4.09 | 0 | -4.09 |
-| O'Shea | 3.00 | -1 | -4.00 |
-| Rushworth | 2.93 | -1 | -3.93 |
+| Kelleher | 4.99 | -4 | -8.99 |
+| Gomes | 3.25 | -2 | -5.25 |
+| Tzolakis | 5.01 | 0 | -5.01 |
+| Robinson | 1.98 | -3 | -4.98 |
+| Van den Berg | 4.55 | 0 | -4.55 |
 
 **By position, latest gameweek**
 
 | Pos | n | Predicted avg | Actual avg |
 |---|---|---|---|
-| GKP | 20 | 3.30 | 3.35 |
-| DEF | 81 | 2.69 | 2.84 |
-| MID | 83 | 2.85 | 3.83 |
-| FWD | 19 | 3.38 | 4.00 |
+| GKP | 20 | 3.35 | 2.55 |
+| DEF | 80 | 2.71 | 3.19 |
+| MID | 81 | 2.99 | 3.47 |
+| FWD | 16 | 3.43 | 4.00 |
