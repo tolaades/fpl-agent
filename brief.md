@@ -2,23 +2,23 @@
 
 Deadline **Tue 29 Dec 13:00 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW18-22
 
-## Recommended XI (4-4-2) - 40.1 projected, 47.6 with captain
+## Recommended XI (4-4-2) - 38.7 projected, 46.2 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
 | GKP | Kinsky | TOT | BHA(H) | 0.63 | 1.32 | 3.41 |
-| DEF | Kayode | BRE | COV(A) | 2.11 | 0.87 | 4.01 |
-| DEF | Ajer | BRE | COV(A) | 2.11 | 0.87 | 3.92 |
-| DEF | Shaw | MUN | SUN(H) | 1.55 | 1.18 | 2.73 |
+| DEF | Kayode | BRE | COV(A) | 2.11 | 0.87 | 3.56 |
+| DEF | Ajer | BRE | COV(A) | 2.11 | 0.87 | 3.06 |
+| DEF | Shaw | MUN | SUN(H) | 1.55 | 1.18 | 2.95 |
 | DEF | Calafiori | ARS | FUL(A) | 1.71 | 0.65 | 1.84 |
 | MID | Groß | BHA | TOT(A) | 1.32 | 0.63 | 4.30 |
 | MID | Szoboszlai | LIV | AVL(A) | 1.22 | 1.52 | 4.16 |
 | MID | Palmer | CHE | IPS(A) | 2.13 | 1.47 | 3.86 |
-| MID | Schade | BRE | COV(A) | 2.11 | 0.87 | 1.94 |
+| MID | Schade | BRE | COV(A) | 2.11 | 0.87 | 1.58 |
 | FWD | Haaland **(C)** | MCI | EVE(A) | 1.70 | 1.12 | 7.51 |
 | FWD | João Pedro | CHE | IPS(A) | 2.13 | 1.47 | 2.42 |
 
-**Bench:** Cherki (1.4), Wissa (0.6), Virgil (0.3), Lammens (2.9)
+**Bench:** Cherki (1.4), Wissa (0.6), Virgil (0.3), Lammens (3.1)
 
 ## Transfers (0 free)
 
@@ -26,10 +26,10 @@ Deadline **Tue 29 Dec 13:00 America/New_York** | bank £0.1m | 0 free transfer(s
 |---|---|---|---|---|
 | Virgil | De Cuyper | BHA | £5.8m | +26.91 |
 | Virgil | Vuskovic | BHA | £5.6m | +21.75 |
-| Virgil | Muharemović | LEE | £5.5m | +19.39 |
+| Virgil | Muharemović | LEE | £5.5m | +19.08 |
 | Virgil | F.Kadıoğlu | BHA | £4.3m | +18.62 |
-| Virgil | Elvedi | LEE | £4.5m | +18.35 |
 | Virgil | Jacquet | LIV | £5.3m | +18.16 |
+| Virgil | Elvedi | LEE | £4.5m | +18.08 |
 | Virgil | Hill | BOU | £6.0m | +17.81 |
 | Virgil | Mukiele | SUN | £5.3m | +17.42 |
 

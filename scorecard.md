@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 28 Dec 2026_
+_Updated 29 Dec 2026_
 
 ## Summary
 
@@ -19,10 +19,11 @@ _Updated 28 Dec 2026_
 | 14 | 203 | 2.85 | 3.04 | +0.19 | 2.25 | 45.0 | 30 |
 | 15 | 203 | 2.88 | 3.40 | +0.52 | 2.56 | 45.6 | 44 |
 | 16 | 197 | 2.95 | 3.30 | +0.36 | 2.24 | 44.7 | 46 |
+| 17 | 192 | 2.90 | 3.34 | +0.44 | 2.24 | 43.4 | 73 |
 
 ## Calibration
 
-Mean bias across 13 gameweeks: **+0.25 points per player**.
+Mean bias across 14 gameweeks: **+0.27 points per player**.
 Within noise. No adjustment justified.
 
 ## Minutes
@@ -42,24 +43,25 @@ Within noise. No adjustment justified.
 | 14 | 99 | 6 | 0 |
 | 15 | 102 | 7 | 3 |
 | 16 | 107 | 6 | 0 |
+| 17 | 106 | 8 | 1 |
 
 Early substitutions are expensive: 1 appearance point instead of 2, no clean sheet, and usually no defensive contribution. If this column stays high the minutes model is the problem, not the attacking projections.
 
-## Biggest misses, GW16
+## Biggest misses, GW17
 
 | Player | Predicted | Actual | Error |
 |---|---|---|---|
-| Kelleher | 4.99 | -4 | -8.99 |
-| Gomes | 3.25 | -2 | -5.25 |
-| Tzolakis | 5.01 | 0 | -5.01 |
-| Robinson | 1.98 | -3 | -4.98 |
-| Van den Berg | 4.55 | 0 | -4.55 |
+| O.Dango | 5.84 | 1 | -4.84 |
+| Alysson | 4.70 | 0 | -4.70 |
+| Barnes | 6.35 | 2 | -4.35 |
+| Bruno G. | 3.85 | 0 | -3.85 |
+| Wirtz | 4.57 | 1 | -3.57 |
 
 **By position, latest gameweek**
 
 | Pos | n | Predicted avg | Actual avg |
 |---|---|---|---|
-| GKP | 20 | 3.35 | 2.55 |
-| DEF | 80 | 2.71 | 3.19 |
-| MID | 81 | 2.99 | 3.47 |
-| FWD | 16 | 3.43 | 4.00 |
+| GKP | 19 | 3.10 | 3.95 |
+| DEF | 74 | 2.72 | 3.41 |
+| MID | 83 | 2.91 | 3.04 |
+| FWD | 16 | 3.44 | 3.94 |
