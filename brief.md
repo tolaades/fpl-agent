@@ -1,41 +1,41 @@
-# Gameweek 18 brief
+# Gameweek 19 brief
 
-Deadline **Tue 29 Dec 13:00 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW18-22
+Deadline **Fri 01 Jan 13:30 America/New_York** | bank £0.1m | 0 free transfer(s) | horizon GW19-23
 
-## Recommended XI (4-4-2) - 38.7 projected, 46.2 with captain
+## Recommended XI (4-4-2) - 34.1 projected, 41.0 with captain
 
 | Pos | Player | Club | Fixture | xGF | xGA | xPts |
 |---|---|---|---|---|---|---|
-| GKP | Kinsky | TOT | BHA(H) | 0.63 | 1.32 | 3.41 |
-| DEF | Kayode | BRE | COV(A) | 2.11 | 0.87 | 3.56 |
-| DEF | Ajer | BRE | COV(A) | 2.11 | 0.87 | 3.06 |
-| DEF | Shaw | MUN | SUN(H) | 1.55 | 1.18 | 2.95 |
-| DEF | Calafiori | ARS | FUL(A) | 1.71 | 0.65 | 1.84 |
-| MID | Groß | BHA | TOT(A) | 1.32 | 0.63 | 4.30 |
-| MID | Szoboszlai | LIV | AVL(A) | 1.22 | 1.52 | 4.16 |
-| MID | Palmer | CHE | IPS(A) | 2.13 | 1.47 | 3.86 |
-| MID | Schade | BRE | COV(A) | 2.11 | 0.87 | 1.58 |
-| FWD | Haaland **(C)** | MCI | EVE(A) | 1.70 | 1.12 | 7.51 |
-| FWD | João Pedro | CHE | IPS(A) | 2.13 | 1.47 | 2.42 |
+| GKP | Kinsky | TOT | MCI(A) | 0.75 | 1.72 | 3.12 |
+| DEF | Kayode | BRE | CRY(H) | 3.00 | 0.82 | 2.72 |
+| DEF | Ajer | BRE | CRY(H) | 3.00 | 0.82 | 2.22 |
+| DEF | Shaw | MUN | BHA(A) | 0.54 | 3.23 | 1.71 |
+| DEF | Calafiori | ARS | IPS(H) | 2.73 | 0.56 | 1.58 |
+| MID | Groß | BHA | MUN(H) | 3.23 | 0.54 | 5.82 |
+| MID | Szoboszlai | LIV | COV(H) | 2.64 | 0.59 | 3.23 |
+| MID | Palmer | CHE | NEW(H) | 2.16 | 1.54 | 2.87 |
+| MID | Cherki | MCI | TOT(H) | 1.72 | 0.75 | 2.09 |
+| FWD | Haaland **(C)** | MCI | TOT(H) | 1.72 | 0.75 | 6.88 |
+| FWD | João Pedro | CHE | NEW(H) | 2.16 | 1.54 | 1.85 |
 
-**Bench:** Cherki (1.4), Wissa (0.6), Virgil (0.3), Lammens (3.1)
+**Bench:** Schade (1.4), Wissa (0.5), Virgil (0.4), Lammens (2.3)
 
 ## Transfers (0 free)
 
 | Out | In | Club | Price | Gain over horizon |
 |---|---|---|---|---|
-| Virgil | De Cuyper | BHA | £5.8m | +26.91 |
-| Virgil | Vuskovic | BHA | £5.6m | +21.75 |
-| Virgil | Muharemović | LEE | £5.5m | +19.08 |
-| Virgil | F.Kadıoğlu | BHA | £4.3m | +18.62 |
-| Virgil | Jacquet | LIV | £5.3m | +18.16 |
-| Virgil | Elvedi | LEE | £4.5m | +18.08 |
-| Virgil | Hill | BOU | £6.0m | +17.81 |
-| Virgil | Mukiele | SUN | £5.3m | +17.42 |
+| Virgil | De Cuyper | BHA | £5.9m | +23.33 |
+| Virgil | Vuskovic | BHA | £5.7m | +20.36 |
+| Virgil | Muharemović | LEE | £5.5m | +19.09 |
+| Virgil | Elvedi | LEE | £4.5m | +18.69 |
+| Virgil | Bogle | LEE | £4.9m | +18.13 |
+| Virgil | F.Kadıoğlu | BHA | £4.3m | +16.78 |
+| Virgil | Justin | LEE | £4.6m | +16.44 |
+| Wissa | Kostoulas | BHA | £5.4m | +15.18 |
 
 ## Risk in your squad
 
-- **Virgil** (Liverpool) - Knee injury - 25% chance of playing | 25% to play
+- **Virgil** (Liverpool) - Knee injury - 50% chance of playing | 50% to play
 - **João Pedro** (Chelsea) - Knee injury - 75% chance of playing | 75% to play
 
 ## Your plan
