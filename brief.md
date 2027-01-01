@@ -26,11 +26,11 @@ Deadline **Fri 01 Jan 13:30 America/New_York** | bank £0.1m | 0 free transfer(s
 |---|---|---|---|---|
 | Virgil | De Cuyper | BHA | £5.9m | +22.97 |
 | Virgil | Vuskovic | BHA | £5.7m | +20.10 |
-| Virgil | Muharemović | LEE | £5.5m | +18.92 |
+| Virgil | Muharemović | LEE | £5.6m | +18.92 |
 | Virgil | Silva | BOU | £5.3m | +18.70 |
-| Virgil | Elvedi | LEE | £4.5m | +18.52 |
-| Virgil | Bogle | LEE | £4.9m | +17.95 |
-| Virgil | Jacquet | LIV | £5.3m | +17.80 |
+| Virgil | Elvedi | LEE | £4.6m | +18.52 |
+| Virgil | Bogle | LEE | £5.0m | +17.95 |
+| Virgil | Jacquet | LIV | £5.4m | +17.80 |
 | Virgil | F.Kadıoğlu | BHA | £4.3m | +16.52 |
 
 ## Risk in your squad

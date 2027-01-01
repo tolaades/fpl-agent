@@ -1,6 +1,6 @@
 # Model scorecard
 
-_Updated 31 Dec 2026_
+_Updated 01 Jan 2027_
 
 ## Summary
 
@@ -20,10 +20,11 @@ _Updated 31 Dec 2026_
 | 15 | 203 | 2.88 | 3.40 | +0.52 | 2.56 | 45.6 | 44 |
 | 16 | 197 | 2.95 | 3.30 | +0.36 | 2.24 | 44.7 | 46 |
 | 17 | 192 | 2.90 | 3.34 | +0.44 | 2.24 | 43.4 | 73 |
+| 18 | 193 | 2.87 | 3.36 | +0.49 | 2.42 | 46.2 | 46 |
 
 ## Calibration
 
-Mean bias across 14 gameweeks: **+0.27 points per player**.
+Mean bias across 15 gameweeks: **+0.28 points per player**.
 Within noise. No adjustment justified.
 
 ## Minutes
@@ -44,24 +45,25 @@ Within noise. No adjustment justified.
 | 15 | 102 | 7 | 3 |
 | 16 | 107 | 6 | 0 |
 | 17 | 106 | 8 | 1 |
+| 18 | 101 | 9 | 4 |
 
 Early substitutions are expensive: 1 appearance point instead of 2, no clean sheet, and usually no defensive contribution. If this column stays high the minutes model is the problem, not the attacking projections.
 
-## Biggest misses, GW17
+## Biggest misses, GW18
 
 | Player | Predicted | Actual | Error |
 |---|---|---|---|
-| O.Dango | 5.84 | 1 | -4.84 |
-| Alysson | 4.70 | 0 | -4.70 |
-| Barnes | 6.35 | 2 | -4.35 |
-| Bruno G. | 3.85 | 0 | -3.85 |
-| Wirtz | 4.57 | 1 | -3.57 |
+| Haaland | 7.51 | 2 | -5.51 |
+| Ajayi | 4.17 | -1 | -5.17 |
+| Enzo | 4.44 | 0 | -4.44 |
+| Hill | 4.29 | 0 | -4.29 |
+| Tzolakis | 4.23 | 0 | -4.23 |
 
 **By position, latest gameweek**
 
 | Pos | n | Predicted avg | Actual avg |
 |---|---|---|---|
-| GKP | 19 | 3.10 | 3.95 |
-| DEF | 74 | 2.72 | 3.41 |
-| MID | 83 | 2.91 | 3.04 |
-| FWD | 16 | 3.44 | 3.94 |
+| GKP | 19 | 3.19 | 3.16 |
+| DEF | 76 | 2.69 | 2.87 |
+| MID | 80 | 2.88 | 3.89 |
+| FWD | 18 | 3.25 | 3.28 |
